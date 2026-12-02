@@ -1,0 +1,49 @@
+[
+    {
+        "key": "ctrl+alt+k",
+        "command": "workbench.action.openGlobalKeybindings"
+    },
+
+    {
+        "key": "f3",
+        "command": "editor.action.revealDefinition"
+    },
+
+    {
+        "key": "shift+f3",
+        "command": "editor.action.goToReferences"
+    },
+
+    {
+        "key": "ctrl+1",
+        "command": "editor.action.quickFix"
+    },
+
+    {
+        "key": "ctrl+shift+r",
+        "command": "workbench.action.quickOpen"
+    },
+
+    {
+        "key": "ctrl+t",
+        "command": "workbench.action.showAllSymbols"
+    },
+
+    {
+        "key": "ctrl+shift+t",
+        "command": "workbench.action.showAllSymbols",
+        "args": ""
+    },
+
+    {
+        "key": "ctrl+k",
+        "command": "editor.action.nextMatchFindAction",
+        "when": "editorFocus"
+    },
+
+    {
+        "key": "ctrl+shift+k",
+        "command": "editor.action.previousMatchFindAction",
+        "when": "editorFocus"
+    }
+]
