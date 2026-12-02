@@ -1,0 +1,3 @@
+Ctrl+Shift+P
+Preferences: Open Keyboard Shortcuts (JSON)  *** not the default one ***
+
